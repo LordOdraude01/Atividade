@@ -1,0 +1,355 @@
+type: collection.insomnia.rest/5.0
+name: Projeto
+meta:
+  id: wrk_a1fd592262ff4a02a91a516eda66dbd2
+  created: 1758759819800
+  modified: 1758759819800
+  description: ""
+collection:
+  - url: localhost:5000/player
+    name: Criar player
+    meta:
+      id: req_6b8a79c5dfda48578c7ddc3226b93824
+      created: 1758759872881
+      modified: 1758764519266
+      isPrivate: false
+      description: ""
+      sortKey: -1758763626069.5
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome": "Carlos",
+        	"classe": "Guerreiro",
+        	"vida": 10
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/player/1
+    name: Atualizar vida
+    meta:
+      id: req_f828a29227ff4742bb2b24c6cc80af53
+      created: 1758762983197
+      modified: 1758764521858
+      isPrivate: false
+      description: ""
+      sortKey: -1758763626019.5
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome": "Carlos",
+        	"classe": "Guerreiro",
+        	"vida": 5
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/player/1
+    name: Players
+    meta:
+      id: req_88ae8fbcffd745b1882ae2a640e4d914
+      created: 1758764268742
+      modified: 1758764539057
+      isPrivate: false
+      description: ""
+      sortKey: -1758763626044.5
+    method: GET
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/player/1
+    name: Deletar player
+    meta:
+      id: req_0d988756657d46cf9e9b053034303051
+      created: 1758764545838
+      modified: 1758764581568
+      isPrivate: false
+      description: ""
+      sortKey: -1758763625919.5
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/avaliacoes/3
+    name: Deletar avaliaco
+    meta:
+      id: req_7ac5a53e609741af94ee363e8e3323fa
+      created: 1758764637580
+      modified: 1758768701550
+      isPrivate: false
+      description: ""
+      sortKey: -1758768178421.5
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/avaliacoes/1
+    name: Atualizar avaliacao
+    meta:
+      id: req_5d0ec4a58ee64b03ae837f285224b717
+      created: 1758764652378
+      modified: 1758768705167
+      isPrivate: false
+      description: ""
+      sortKey: -1758768254502.75
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        "avaliaco": "Gostei"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: ""
+    name: New Request
+    meta:
+      id: req_57243d21df574e109db8bc8cf956aea4
+      created: 1758764658701
+      modified: 1758813663057
+      isPrivate: false
+      description: ""
+      sortKey: -1758768254602.75
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/avaliacoes/
+    name: "Criar avaliacao "
+    meta:
+      id: req_368f3b59ea0f4e11aecd842ca1a04498
+      created: 1758764664766
+      modified: 1758802882375
+      isPrivate: false
+      description: ""
+      sortKey: -1758768254802.75
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"email": "cebolinha@gmail.com",
+        	"avaliacao": "Que jogo bom"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/avaliacoes/
+    name: "Avaliacoes "
+    meta:
+      id: req_c9c0706ba9134169a52162dcf42b81ca
+      created: 1758764723245
+      modified: 1758802915629
+      isPrivate: false
+      description: ""
+      sortKey: -1758768254702.75
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/missoes/1
+    name: "Deletar missao "
+    meta:
+      id: req_2c174fb9cc854262a3e9c2e9bc119fa0
+      created: 1758764812533
+      modified: 1758813620074
+      isPrivate: false
+      description: ""
+      sortKey: -1758764812533
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/missoes/1
+    name: "Atualizar missao "
+    meta:
+      id: req_b7576fb78ae54fb2b3315e9a236e94e7
+      created: 1758767721934
+      modified: 1758813606884
+      isPrivate: false
+      description: ""
+      sortKey: -1758767721934
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"dificuldade": "Média"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/missoes/
+    name: "Criar missao "
+    meta:
+      id: req_7c5c85add570496aac506e80d19ed0e0
+      created: 1758768330584
+      modified: 1758813654148
+      isPrivate: false
+      description: ""
+      sortKey: -1758768102340.25
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"titulo": "Nome da missao",
+        	"descricao": "Faça tal coisa",
+        	"dificuldade": "Baixa",
+        	"id": 1
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:5000/missoes/
+    name: "Missoes "
+    meta:
+      id: req_725c80b3fe2f45299250e47d6fe8e436
+      created: 1758768596871
+      modified: 1758813595973
+      isPrivate: false
+      description: ""
+      sortKey: -1758768026259
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_8d801459716fbd7974c27d666c8695f01e87e2ef
+    created: 1758759819866
+    modified: 1758759819866
+environments:
+  name: Base Environment
+  meta:
+    id: env_8d801459716fbd7974c27d666c8695f01e87e2ef
+    created: 1758759819858
+    modified: 1758759819858
+    isPrivate: false
